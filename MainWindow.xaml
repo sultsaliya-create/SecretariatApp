@@ -1,0 +1,33 @@
+﻿<Window x:Class="SecretariatApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Секретариат ГС — Курултай РБ" Height="550" Width="900"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="35"/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка -->
+        <Border Background="#1a3a6b" Grid.Row="0">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0">
+                <TextBlock Text="Секретариат Государственного Собрания — Курултая РБ" 
+                           FontSize="18" FontWeight="Bold" Foreground="White"/>
+                <TextBlock Text=" | Кадровый учёт" FontSize="16" Foreground="#cccccc" Margin="15,0,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Контент -->
+        <Frame NavigationUIVisibility="Hidden" Grid.Row="1" Name="MainFrame"/>
+
+        <!-- Нижняя панель -->
+        <Border Background="#2c3e50" Grid.Row="2">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,15,0">
+                <Button Content="← Назад" Name="BtnBack" Width="70" Height="25" 
+                        Click="BtnBack_Click" Background="#e74c3c" Foreground="White"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

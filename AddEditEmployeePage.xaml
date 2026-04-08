@@ -1,0 +1,45 @@
+﻿<Page x:Class="SecretariatApp.AddEditEmployeePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Редактирование сотрудника">
+
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Фамилия:" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Имя:" Grid.Row="1" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Отчество:" Grid.Row="2" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Должность:" Grid.Row="3" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Отдел:" Grid.Row="4" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Телефон:" Grid.Row="5" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Email:" Grid.Row="6" VerticalAlignment="Center" FontWeight="Bold"/>
+        <TextBlock Text="Дата приёма:" Grid.Row="7" VerticalAlignment="Center" FontWeight="Bold"/>
+
+        <TextBox x:Name="TbLastName" Grid.Column="1" Width="250" HorizontalAlignment="Left" MaxLength="50"/>
+        <TextBox x:Name="TbFirstName" Grid.Row="1" Grid.Column="1" Width="250" HorizontalAlignment="Left" MaxLength="50"/>
+        <TextBox x:Name="TbPatronymic" Grid.Row="2" Grid.Column="1" Width="250" HorizontalAlignment="Left" MaxLength="50"/>
+        <TextBox x:Name="TbPosition" Grid.Row="3" Grid.Column="1" Width="300" HorizontalAlignment="Left" MaxLength="100"/>
+        <TextBox x:Name="TbDepartment" Grid.Row="4" Grid.Column="1" Width="200" HorizontalAlignment="Left" MaxLength="100"/>
+        <TextBox x:Name="TbPhone" Grid.Row="5" Grid.Column="1" Width="180" HorizontalAlignment="Left" MaxLength="20"/>
+        <TextBox x:Name="TbEmail" Grid.Row="6" Grid.Column="1" Width="250" HorizontalAlignment="Left" MaxLength="100"/>
+        <DatePicker x:Name="DpHireDate" Grid.Row="7" Grid.Column="1" Width="150" HorizontalAlignment="Left"/>
+
+        <Button Content="💾 Сохранить" Grid.Row="8" Grid.ColumnSpan="2" Width="150" Height="35"
+                Name="BtnSave" Click="BtnSave_Click" Background="#28a745" Foreground="White"
+                HorizontalAlignment="Center" Margin="0,10"/>
+    </Grid>
+</Page>
